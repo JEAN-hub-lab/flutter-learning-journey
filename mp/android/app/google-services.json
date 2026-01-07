@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "258341904794",
+    "project_id": "mp-contact-lab8-jean",
+    "storage_bucket": "mp-contact-lab8-jean.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258341904794:android:649b47c0700e030197da23",
+        "android_client_info": {
+          "package_name": "com.example.mp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyGNCF_6Y60RjcyGvVAFw98lL0Y_49g1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

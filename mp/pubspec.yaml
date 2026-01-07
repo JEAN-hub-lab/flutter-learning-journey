@@ -1,0 +1,50 @@
+name: mp
+description: "Contact DB with images"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # -------------------------
+  # Local DB (Offline-first)
+  # -------------------------
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.0.0
+
+  # -------------------------
+  # Image & UI
+  # -------------------------
+  image_picker: ^1.0.7
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+
+  # -------------------------
+  # 🔥 Firebase (Lab 8)
+  # -------------------------
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.5.0
+  internet_connection_checker: ^1.0.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/A.jpg
+    - assets/images/B.jpg
+    - assets/images/C.jpg
+    - assets/images/default.jpg
